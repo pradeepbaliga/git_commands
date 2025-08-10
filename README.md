@@ -1,7 +1,7 @@
-## git-tips
-> Collection of `git-tips`, want to add your tips? Checkout [contributing.md](./contributing.md)
+## git-commands
+> Collection of `git-commands`, want to add your tips? Checkout [contributing.md](./contributing.md)
 
-[English](http://git.io/git-tips) | [中文](https://github.com/521xueweihan/git-tips) | [Русский](https://github.com/Imangazaliev/git-tips) | [한국어](https://github.com/mingrammer/git-tips) | [Tiếng Việt](https://github.com/hprobotic/git-tips) | [日本語](https://github.com/isotai/git-tips) | [नेपाली](https://github.com/amarduwal/git-tips) | [Polski](https://github.com/mbiesiad/tips) | [فارسی](https://github.com/javadnikbakht/git-tips)
+[English](http://git.io/git-commands) | [中文](https://github.com/521xueweihan/git-commands) | [Русский](https://github.com/Imangazaliev/git-commands) | [한국어](https://github.com/mingrammer/git-commands) | [Tiếng Việt](https://github.com/hprobotic/git-commands) | [日本語](https://github.com/isotai/git-commands) | [नेपाली](https://github.com/amarduwal/git-commands) | [Polski](https://github.com/mbiesiad/tips) | [فارسی](https://github.com/javadnikbakht/git-commands)
 
 ### __Tools:__
 
